@@ -4,7 +4,7 @@
 
 An open-source decision model and Streamlit app, built on every regular-season play from **4,072 NHL games**: 2023-24, 2024-25 and 2025-26, plus the 2026-27 games to date. Submission for the **AQX Sports Analytics Data Bowl 4.0**.
 
-**▶ Live app: [https://waazy-w.github.io/pull-the-goalie/](https://waazy-w.github.io/pull-the-goalie/)**. It runs entirely in your browser via [stlite](https://github.com/whitphx/stlite); the first load takes about 20 to 40 seconds.
+**▶ Live app: [https://imwaazy.github.io/pull-the-goalie/](https://imwaazy.github.io/pull-the-goalie/)**. It runs entirely in your browser via [stlite](https://github.com/whitphx/stlite); the first load takes about 20 to 40 seconds.
 
 | | Model: optimal pull (95% CI) | What NHL teams actually do (median) |
 |---|---|---|
